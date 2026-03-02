@@ -4,12 +4,12 @@
 
 int main()
 {
-    uint8_t data;
-    uint8_t crc;
+    uint8_t data[20] ={0x81, 0x01, 0x11, 0xA2, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x31, 0x32, 0x33, 0x34};;
+    uint16_t crc;
 
-    data = 0x34;
-    crc = crc8_maxim(&data, 1);
+     
+    crc = crc16_maxim(data, 20);
 
-    printf("data:%02x, crc:%02x\n", data, crc);
+    printf("crc:%04x\n", crc);
     return 0;
 }

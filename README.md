@@ -29,9 +29,5 @@
 
 #### CRC计算工具
 
-在线计算工具：www.ip33.com/crc.html
 
-离线计算工具：
 
-- CRC_Calc v0.1：http://xz.w10a.com/Small/CRCJISUANQI.zip
-- 格西CRC计算器：http://www.geshe.com/home/products/GToolbox/bin/GCRC.exe
